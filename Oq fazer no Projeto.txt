@@ -1,0 +1,3 @@
+O1: Classificação;
+O2 e O3: Regressão;
+O4: Seleção de melhores atributos.
